@@ -53,3 +53,7 @@ src/
 
 - Strictly Testnet — no Mainnet transactions possible
 - Freighter must be unlocked and set to Testnet network before connecting
+
+## Photos
+<img width="1502" height="971" alt="image" src="https://github.com/user-attachments/assets/19dedc2e-f756-4f92-918a-4102dc9a2061" />
+
